@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AL FATAH TRADERS | Products & General Order Supplies</title>
+  <meta name="description" content="Al Fatah Traders — premier commercial supplier for HVAC & Air Conditioning, Spare Parts, Refrigeration, Electrical, Plumbing, Tools, Safety PPE, Fire Equipment, Medical & General Order Supplies. Submit your RFQ online today.">
+  <meta name="keywords" content="HVAC suppliers, general order supplies, electrical items, safety PPE, plumbing, refrigeration, medical supplies, tools hardware">
+  <meta property="og:title" content="AL FATAH TRADERS | Products & General Order Supplies">
+  <meta property="og:description" content="Your trusted single-source commercial supplier. 12 product categories, 150+ items. Submit RFQ online.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-mesh" aria-hidden="true"></div>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923000000000?text=Hello%20Al%20Fatah%20Traders%2C%20I%20would%20like%20to%20request%20a%20quotation%20for%20your%20supplies."
+     class="whatsapp-btn" id="whatsappBtn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-label">WhatsApp</span>
+  </a>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="AL FATAH TRADERS Home">
+        <div class="logo-icon" aria-hidden="true">A</div>
+        <div class="logo-text">
+          <h2>AL FATAH</h2>
+          <span>TRADERS • SUPPLIES</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li role="listitem"><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li role="listitem"><a href="#catalog" class="nav-link" data-section="catalog">Catalog</a></li>
+        <li role="listitem"><a href="#advantages" class="nav-link" data-section="advantages">Why Us</a></li>
+        <li role="listitem"><a href="#calculator" class="nav-link" data-section="calculator">Estimator</a></li>
+        <li role="listitem"><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="rfq-cart-btn" id="openRfqBtn" onclick="openRFQDrawer()" aria-label="Open RFQ list">
+          <i data-lucide="file-text" style="width:18px;height:18px;" aria-hidden="true"></i>
+          <span>RFQ List</span>
+          <span class="cart-count" id="rfqCount" aria-live="polite">0</span>
+        </button>
+
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle Theme">
+          <i data-lucide="sun" aria-hidden="true"></i>
+        </button>
+
+        <button class="mobile-nav-toggle" id="mobileToggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="navMenu">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge badge-gold reveal-fade">
+          <i data-lucide="award" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Premium Commercial &amp; General Order Supplies
+        </div>
+
+        <h1 class="hero-title reveal-fade" id="heroTitle">
+          Industrial Grade Supplies<br>
+          <span class="gradient-text">&amp; Enterprise Procurement</span>
+        </h1>
+
+        <p class="hero-description reveal-fade">
+          <strong>AL FATAH TRADERS</strong> is your trusted single-source supplier for HVAC &amp; Air Conditioning, HVAC Spares, Refrigeration, Electricals, Plumbing, Water Pumps, Tools &amp; Hardware, Safety PPE, Fire Equipment &amp; Medical Supplies.
+        </p>
+
+        <div class="hero-buttons reveal-fade">
+          <a href="#catalog" class="btn btn-primary" id="exploreCatalogBtn">
+            <i data-lucide="grid" aria-hidden="true"></i> Explore Complete Catalog
+          </a>
+          <button class="btn btn-secondary" onclick="openRFQDrawer()" id="buildQuoteBtn">
+            <i data-lucide="file-check-2" aria-hidden="true"></i> Build Quick Quotation
+          </button>
+        </div>
+
+        <div class="hero-stats reveal-fade">
+          <div class="stat-item">
+            <span class="stat-number" data-target="12" aria-label="12 main product sectors">0</span>
+            <span class="stat-label">Main Product Sectors</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="150" aria-label="150+ sub-items listed">0</span>
+            <span class="stat-label">Sub-Items Listed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="5000" aria-label="5000+ in-stock products">0</span>
+            <span class="stat-label">In-Stock Products</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="100" aria-label="100% quality assured">0</span>
+            <span class="stat-label">% Quality Assured</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right">
+        <div class="hero-visual-card">
+          <img src="assets/hero.png" alt="Al Fatah Traders industrial warehouse and supplies facility" class="hero-img" loading="eager">
+
+          <div class="floating-badge" aria-hidden="true">
+            <i data-lucide="check-circle-2" style="color:var(--primary);width:22px;height:22px;"></i>
+            <div>
+              <span class="floating-badge-label">ISO COMPLIANT</span>
+              <strong class="floating-badge-value">Certified Order Delivery</strong>
+            </div>
+          </div>
+
+          <div class="hero-card-overlay">
+            <h4 class="hero-overlay-title">Enterprise Bulk Orders &amp; RFQ</h4>
+            <p class="hero-overlay-desc">Instant customized quotation generation with complete specification sheets.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Search Bar Section -->
+  <section class="search-banner-section container" aria-label="Product search">
+    <div class="search-banner-card">
+      <div class="search-input-group">
+        <i data-lucide="search" class="search-icon" aria-hidden="true"></i>
+        <input
+          type="search"
+          id="catalogSearchInput"
+          class="search-input"
+          placeholder="Search all 12 categories — Compressors, Cables, Pumps, Gloves, Safety..."
+          aria-label="Search product catalog"
+          autocomplete="off"
+        >
+        <button class="search-clear-btn" id="searchClearBtn" aria-label="Clear search" title="Clear" style="display:none;">
+          <i data-lucide="x" style="width:16px;height:16px;" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="search-quick-tags" aria-label="Quick search tags">
+        <span class="tags-label">Popular:</span>
+        <button class="tag-btn" data-query="HVAC">HVAC</button>
+        <button class="tag-btn" data-query="Compressors">Compressors</button>
+        <button class="tag-btn" data-query="Pumps">Water Pumps</button>
+        <button class="tag-btn" data-query="Safety">PPE &amp; Safety</button>
+        <button class="tag-btn" data-query="Medical">Medical</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section class="catalog-section" id="catalog" aria-labelledby="catalogTitle">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge reveal-fade">PRODUCTS &amp; GENERAL ORDER SUPPLIES</span>
+        <h2 class="section-title reveal-fade" id="catalogTitle">Complete 12-Category Supply Catalog</h2>
+        <p class="section-subtitle reveal-fade">Click any category to view all items and add them to your Request For Quotation (RFQ) batch.</p>
+      </div>
+
+      <div class="category-filter-nav" role="tablist" aria-label="Filter by category">
+        <button class="filter-btn active" data-group="all" role="tab" aria-selected="true">
+          <i data-lucide="layers" style="width:16px;height:16px;" aria-hidden="true"></i> All Categories
+        </button>
+        <button class="filter-btn" data-group="hvac" role="tab" aria-selected="false">
+          <i data-lucide="wind" style="width:16px;height:16px;" aria-hidden="true"></i> HVAC &amp; Cooling
+        </button>
+        <button class="filter-btn" data-group="electrical" role="tab" aria-selected="false">
+          <i data-lucide="zap" style="width:16px;height:16px;" aria-hidden="true"></i> Electrical
+        </button>
+        <button class="filter-btn" data-group="plumbing" role="tab" aria-selected="false">
+          <i data-lucide="droplet" style="width:16px;height:16px;" aria-hidden="true"></i> Plumbing &amp; Pumps
+        </button>
+        <button class="filter-btn" data-group="tools" role="tab" aria-selected="false">
+          <i data-lucide="wrench" style="width:16px;height:16px;" aria-hidden="true"></i> Tools &amp; Hardware
+        </button>
+        <button class="filter-btn" data-group="safety" role="tab" aria-selected="false">
+          <i data-lucide="shield-check" style="width:16px;height:16px;" aria-hidden="true"></i> Safety &amp; PPE
+        </button>
+        <button class="filter-btn" data-group="general" role="tab" aria-selected="false">
+          <i data-lucide="box" style="width:16px;height:16px;" aria-hidden="true"></i> General Office
+        </button>
+        <button class="filter-btn" data-group="medical" role="tab" aria-selected="false">
+          <i data-lucide="heart-pulse" style="width:16px;height:16px;" aria-hidden="true"></i> Medical
+        </button>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid" role="list" aria-label="Product categories">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features-section" id="advantages" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-gold reveal-fade">ENTERPRISE EXCELLENCE</span>
+        <h2 class="section-title reveal-fade" id="featuresTitle">Why Partner With Al Fatah Traders?</h2>
+        <p class="section-subtitle reveal-fade">We streamline industrial and general order supply procurement for businesses, contractors, facilities, and healthcare organizations.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-box reveal-fade">
+          <div class="feature-icon-circle" aria-hidden="true"><i data-lucide="shield-badge"></i></div>
+          <h4>100% Quality Guaranteed</h4>
+          <p>All items undergo rigorous quality checks complying with international industrial safety and engineering standards.</p>
+        </div>
+        <div class="feature-box reveal-fade">
+          <div class="feature-icon-circle" aria-hidden="true"><i data-lucide="truck"></i></div>
+          <h4>Rapid Supply Chain</h4>
+          <p>Prompt dispatch and reliable order fulfillment directly to your project location, site, or warehouse facility.</p>
+        </div>
+        <div class="feature-box reveal-fade">
+          <div class="feature-icon-circle" aria-hidden="true"><i data-lucide="dollar-sign"></i></div>
+          <h4>Competitive Bulk Rates</h4>
+          <p>Direct tier-1 wholesaler pricing structure designed to minimize operating costs for enterprise orders.</p>
+        </div>
+        <div class="feature-box reveal-fade">
+          <div class="feature-icon-circle" aria-hidden="true"><i data-lucide="headphones"></i></div>
+          <h4>Dedicated Account Managers</h4>
+          <p>Personalized B2B customer support for RFQ processing, technical inquiries, and order customizations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Budget Estimator -->
+  <section class="calculator-section" id="calculator" aria-labelledby="calcTitle">
+    <div class="container">
+      <div class="calculator-card reveal-fade">
+        <div class="calc-inputs">
+          <span class="badge">INTERACTIVE ESTIMATOR</span>
+          <h2 id="calcTitle">Procurement Budget Estimator</h2>
+          <p class="calc-intro">Get a rapid preliminary budget estimate before submitting your formal Request for Quotation.</p>
+
+          <div class="form-group">
+            <label for="calcCategory">Primary Supply Sector</label>
+            <select id="calcCategory" class="form-control" aria-describedby="calcCategoryHint">
+              <option value="hvac">HVAC &amp; Air Conditioning Systems / Spares</option>
+              <option value="electrical">Electrical Items &amp; Automation</option>
+              <option value="plumbing">Plumbing &amp; Water Systems</option>
+              <option value="safety">Safety PPE &amp; Fire Equipment</option>
+              <option value="medical">Medical &amp; Hospital Supplies</option>
+              <option value="general">General Order Supplies &amp; Office</option>
+              <option value="tools">Tools &amp; Hardware / Building Materials</option>
+            </select>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="calcScale">Project Scale</label>
+              <select id="calcScale" class="form-control">
+                <option value="small">Small (Starter Batch)</option>
+                <option value="medium" selected>Medium (Standard Commercial)</option>
+                <option value="large">Large (Industrial Site)</option>
+                <option value="enterprise">Enterprise (Blanket Contract)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="calcUrgency">Delivery Requirement</label>
+              <select id="calcUrgency" class="form-control">
+                <option value="standard">Standard Dispatch (3–5 Days)</option>
+                <option value="urgent">Express Priority (24–48 Hours)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-results-box">
+          <span class="calc-label">Estimated Supply Budget</span>
+          <div class="calc-estimate-num" id="calcEstimateDisplay" aria-live="polite">$0</div>
+          <p class="calc-note">*Preliminary estimate. Final quote includes exact pricing, taxes &amp; discounts.</p>
+          <button class="btn btn-primary" style="width:100%;margin-top:0.5rem;" onclick="openRFQDrawer()">
+            <i data-lucide="file-plus" aria-hidden="true"></i> Convert to Official RFQ
+          </button>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">
+            <i data-lucide="mail" aria-hidden="true"></i> Send Detailed Inquiry
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Inquiry -->
+  <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge reveal-fade">GET IN TOUCH</span>
+        <h2 class="section-title reveal-fade" id="contactTitle">Request Quotation or Send Inquiry</h2>
+        <p class="section-subtitle reveal-fade">Have a custom order requirement or technical specification? Connect with Al Fatah Traders today.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card reveal-fade">
+          <div>
+            <h3 class="contact-info-heading">Corporate Headquarters</h3>
+            <p class="contact-info-sub">AL FATAH TRADERS — Products &amp; General Order Supplies</p>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true"><i data-lucide="map-pin"></i></div>
+            <div>
+              <strong class="info-label">Location Address</strong>
+              <span class="info-value">Main Commercial Supply Avenue, Trading Hub City</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true"><i data-lucide="phone-call"></i></div>
+            <div>
+              <strong class="info-label">Phone &amp; WhatsApp</strong>
+              <a href="tel:+923000000000" class="info-value info-link">+92 300 0000000</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true"><i data-lucide="mail"></i></div>
+            <div>
+              <strong class="info-label">Official Email</strong>
+              <a href="mailto:info@alfatahtraders.com" class="info-value info-link">info@alfatahtraders.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true"><i data-lucide="clock"></i></div>
+            <div>
+              <strong class="info-label">Business Hours</strong>
+              <span class="info-value">Mon–Sat: 8:00 AM – 7:00 PM</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/923000000000?text=Hello%20Al%20Fatah%20Traders%2C%20I%20need%20a%20quotation."
+             class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-card reveal-fade">
+          <h3 class="form-card-title">Send Direct Inquiry</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="contactName">Full Name <span class="required-star">*</span></label>
+                <input type="text" id="contactName" name="name" class="form-control" placeholder="John Doe" required minlength="2" autocomplete="name">
+                <span class="field-error" id="contactNameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactCompany">Company / Organization</label>
+                <input type="text" id="contactCompany" name="company" class="form-control" placeholder="Acme Construction Ltd" autocomplete="organization">
+              </div>
+            </div>
+            <div class="form-grid-2" style="margin-top:1.25rem;">
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="required-star">*</span></label>
+                <input type="email" id="contactEmail" name="email" class="form-control" placeholder="name@company.com" required autocomplete="email">
+                <span class="field-error" id="contactEmailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Phone Number <span class="required-star">*</span></label>
+                <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+92 300 1234567" required autocomplete="tel">
+                <span class="field-error" id="contactPhoneError"></span>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:1.25rem;">
+              <label for="contactSector">Required Product Sector</label>
+              <select id="contactSector" name="sector" class="form-control" autocomplete="off">
+                <option value="">— Select a category —</option>
+                <option>HVAC &amp; Air Conditioning</option>
+                <option>HVAC Spare Parts</option>
+                <option>Refrigeration Items</option>
+                <option>Electrical Items</option>
+                <option>Plumbing &amp; Sanitary Items</option>
+                <option>Pumps &amp; Water Systems</option>
+                <option>General Order Supplies</option>
+                <option>Tools &amp; Hardware</option>
+                <option>Safety &amp; PPE</option>
+                <option>Fire &amp; Safety Equipment</option>
+                <option>Building &amp; Maintenance Materials</option>
+                <option>Medical &amp; Hospital Supplies</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-top:1.25rem;">
+              <label for="contactMessage">Order Requirements &amp; Specifications <span class="required-star">*</span></label>
+              <textarea id="contactMessage" name="message" class="form-control" rows="4" placeholder="Describe quantity, brand preference, technical specs, or delivery timeline..." required minlength="10"></textarea>
+              <span class="field-error" id="contactMessageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" id="contactSubmitBtn" style="width:100%;margin-top:1.5rem;">
+              <i data-lucide="send" aria-hidden="true"></i>
+              <span id="contactBtnText">Submit General Inquiry</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom:1rem;">
+            <div class="logo-icon" aria-hidden="true">A</div>
+            <div class="logo-text">
+              <h2>AL FATAH</h2>
+              <span>TRADERS</span>
+            </div>
+          </div>
+          <p class="footer-desc">Premier commercial suppliers for HVAC, Refrigeration, Electrical, Plumbing, Safety, Hardware, General Order Supplies &amp; Hospital Equipment.</p>
+          <div class="badge badge-gold" style="margin-top:1rem;">ISO 9001 Certified Supplier</div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product Sectors</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" onclick="filterFromFooter('hvac')">HVAC &amp; Cooling Systems</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('hvac')">HVAC &amp; Refrigeration Spares</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('electrical')">Electrical &amp; Control Panels</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('plumbing')">Plumbing &amp; Water Pumps</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('tools')">Tools &amp; Building Hardware</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Safety &amp; Supplies</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog" onclick="filterFromFooter('safety')">Safety PPE &amp; Helmets</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('safety')">Fire Safety &amp; Alarm Systems</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('general')">General Order Supplies</a></li>
+            <li><a href="#catalog" onclick="filterFromFooter('medical')">Medical &amp; Hospital Consumables</a></li>
+            <li><a href="#calculator">Budget Estimator Tool</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Stay Updated</h4>
+          <p class="footer-newsletter-text">Subscribe for updated wholesale catalog price lists &amp; new stock notifications.</p>
+          <form id="newsletterForm" novalidate>
+            <div class="newsletter-row">
+              <input type="email" id="newsletterEmail" class="form-control" placeholder="Your email address..." required autocomplete="email" aria-label="Newsletter email">
+              <button type="submit" class="btn btn-primary newsletter-submit-btn" aria-label="Subscribe">
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+            <span class="field-error" id="newsletterError"></span>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> AL FATAH TRADERS. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#" onclick="showPrivacyPolicy(event)">Privacy Policy</a>
+          <a href="#" onclick="showTerms(event)">Terms of Supply</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Category Item Selection Modal -->
+  <div class="modal-overlay" id="categoryModal" role="dialog" aria-modal="true" aria-labelledby="modalCatTitle">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalCatTitle" class="modal-title-text">Category Title</h3>
+          <p id="modalCatDesc" class="modal-desc-text">Category description</p>
+        </div>
+        <button class="close-modal-btn" onclick="closeCategoryModal()" aria-label="Close category modal">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-select-hint">
+          <i data-lucide="info" style="width:16px;height:16px;color:var(--primary);" aria-hidden="true"></i>
+          Click items below to add/remove them from your active RFQ list:
+        </div>
+        <div class="modal-select-all-row">
+          <button class="btn btn-outline btn-sm" id="selectAllBtn" onclick="selectAllModalItems()">Select All</button>
+          <button class="btn btn-outline btn-sm" id="deselectAllBtn" onclick="deselectAllModalItems()">Deselect All</button>
+          <span id="modalSelectionCount" class="modal-sel-count">0 selected</span>
+        </div>
+        <div class="category-item-list" id="modalItemList">
+          <!-- Populated by JS -->
+        </div>
+        <div class="modal-footer-actions">
+          <span class="modal-footer-hint">Select as many items as needed for your inquiry.</span>
+          <button class="btn btn-primary" onclick="closeCategoryModal();openRFQDrawer();">
+            <i data-lucide="check-square" aria-hidden="true"></i> Review RFQ Batch
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RFQ Cart Drawer -->
+  <div class="drawer-overlay" id="rfqDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-container">
+      <div class="drawer-header">
+        <div class="drawer-title-group">
+          <i data-lucide="file-spreadsheet" style="color:var(--primary);" aria-hidden="true"></i>
+          <h3 id="drawerTitle">Request For Quotation</h3>
+        </div>
+        <button class="close-modal-btn" onclick="closeRFQDrawer()" aria-label="Close RFQ drawer">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="drawerItemList" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="drawer-footer">
+        <form id="rfqForm" novalidate>
+          <div class="rfq-form-fields">
+            <input type="text" id="rfqClientName" class="form-control" placeholder="Your Name *" required autocomplete="name" aria-label="Your name">
+            <input type="text" id="rfqClientCompany" class="form-control" placeholder="Company / Organization" autocomplete="organization" aria-label="Company name">
+            <div class="rfq-row-2">
+              <input type="email" id="rfqClientEmail" class="form-control" placeholder="Email Address *" required autocomplete="email" aria-label="Email address">
+              <input type="tel" id="rfqClientPhone" class="form-control" placeholder="Phone Number *" required autocomplete="tel" aria-label="Phone number">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-secondary" id="rfqSubmitBtn" style="width:100%;margin-top:0.75rem;">
+            <i data-lucide="send" aria-hidden="true"></i>
+            <span id="rfqBtnText">Submit Quotation Request</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- RFQ Success Modal -->
+  <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle">
+    <div class="modal-container" style="max-width:560px;">
+      <div class="modal-header">
+        <div style="display:flex;align-items:center;gap:0.6rem;">
+          <i data-lucide="check-circle-2" style="color:#10b981;width:28px;height:28px;" aria-hidden="true"></i>
+          <h3 id="successModalTitle">Quotation Request Submitted!</h3>
+        </div>
+        <button class="close-modal-btn" onclick="closeSuccessModal()" aria-label="Close success modal">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body success-modal-body">
+        <div class="success-ref-box">
+          <span class="success-ref-label">Quotation Reference Code</span>
+          <strong class="success-ref-id" id="rfqRefId">AFT-RFQ-000000</strong>
+        </div>
+        <div class="success-summary-box">
+          <div><strong>Client:</strong> <span id="rfqClientSummary">—</span></div>
+          <div style="margin-top:0.5rem;"><strong>Items Requested:</strong> <span id="rfqItemSummary">—</span></div>
+        </div>
+        <p class="success-note">Our account executive will contact you within <strong>24–48 hours</strong> with official wholesale pricing, availability, and delivery schedule.</p>
+        <div class="success-actions">
+          <button class="btn btn-primary" onclick="downloadQuotationPDF()">
+            <i data-lucide="download" aria-hidden="true"></i> Download Quote PDF
+          </button>
+          <button class="btn btn-outline" onclick="closeSuccessModal()">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-overlay" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="modal-container" style="max-width:680px;">
+      <div class="modal-header">
+        <h3 id="policyTitle">Privacy Policy</h3>
+        <button class="close-modal-btn" onclick="closeModal('policyModal')" aria-label="Close privacy policy">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="policy-content">
+          <p><strong>Last updated: August 2026</strong></p>
+          <h4>Information We Collect</h4>
+          <p>When you submit an inquiry or RFQ through our website, we collect your name, company, email, and phone number for the sole purpose of processing your quotation request.</p>
+          <h4>How We Use Your Information</h4>
+          <p>Your information is used exclusively to respond to your inquiry, prepare quotations, and provide order updates. We do not sell or share your data with third parties.</p>
+          <h4>Data Security</h4>
+          <p>We implement industry-standard security measures to protect your personal information from unauthorized access or disclosure.</p>
+          <h4>Contact</h4>
+          <p>For privacy questions, contact us at <a href="mailto:info@alfatahtraders.com">info@alfatahtraders.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms Modal -->
+  <div class="modal-overlay" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+    <div class="modal-container" style="max-width:680px;">
+      <div class="modal-header">
+        <h3 id="termsTitle">Terms of Supply</h3>
+        <button class="close-modal-btn" onclick="closeModal('termsModal')" aria-label="Close terms">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="policy-content">
+          <p><strong>Last updated: August 2026</strong></p>
+          <h4>Order Acceptance</h4>
+          <p>All RFQs are non-binding until a formal purchase order is issued and confirmed in writing by AL FATAH TRADERS.</p>
+          <h4>Pricing</h4>
+          <p>Quoted prices are valid for 7 business days unless otherwise stated. Prices are subject to change based on market rates and availability.</p>
+          <h4>Delivery</h4>
+          <p>Standard delivery is 3–5 working days. Express delivery (24–48 hours) is subject to stock availability and additional charges.</p>
+          <h4>Returns &amp; Warranty</h4>
+          <p>Items may be returned within 7 days of delivery in original condition. Warranty terms vary by product category and manufacturer.</p>
+          <h4>Contact</h4>
+          <p>For supply terms questions, contact us at <a href="mailto:info@alfatahtraders.com">info@alfatahtraders.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
